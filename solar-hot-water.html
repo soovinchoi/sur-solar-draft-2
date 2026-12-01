@@ -10,6 +10,9 @@
 /* mobile:start */
 *{box-sizing:border-box}
 img,svg{max-width:100%}
+.sur-menu,.sur-swipe,.sur-mbar{display:none}
+.sur-menu summary{list-style:none;cursor:pointer}
+.sur-menu summary::-webkit-details-marker{display:none}
 @media (max-width: 900px){
 h1{font-size:52px !important}
 h2{font-size:38px !important}
@@ -29,25 +32,45 @@ p[style*="font-size: 20px"]{font-size:18px !important}
 form[style*="padding: 28px 32px"]{padding:22px 20px !important}
 form label[style*="flex: 0 1"]{flex:1 1 100% !important}
 form button,form [type="submit"]{width:100%}
-a[style*="padding: 18px 30px"],a[style*="padding: 17px 28px"]{flex:1 1 auto;text-align:center}
+a[style*="padding: 18px 30px"],a[style*="padding: 17px 28px"]{flex:1 1 0;text-align:center;padding:15px 8px !important;font-size:15px !important;white-space:nowrap}
 article[style*="padding: 30px"],div[style*="padding: 30px"]{padding:22px !important}
 table{display:block;overflow-x:auto}
 .sur-hero{display:flex !important;flex-direction:column;background:#EEF3FC !important}
 .sur-hero-art{display:none !important}
 .sur-hero-art-m{display:block !important;order:2;width:100%;height:auto}
 #quote form{margin-top:-28px !important}
-.sur-hero-text{padding:44px 20px 24px !important}
+.sur-hero-text{padding:32px 20px 20px !important}
+.sur-hero-text h1{font-size:36px !important}
+.sur-hero-text div[style*="margin-top: 36px"]{margin-top:24px !important;gap:10px !important}
+.sur-nav{display:none !important}
+.sur-menu{display:block !important}
+div.sur-trust[style*="grid"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:18px 14px !important}
+div.sur-trust > div{flex-direction:column;align-items:flex-start !important;gap:8px !important}
+.sur-diagram{overflow-x:auto !important;-webkit-overflow-scrolling:touch}
+.sur-diagram svg{min-width:760px}
+.sur-swipe{display:block !important}
+div.sur-carousel[style*="grid"]{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px !important;margin-left:-20px;margin-right:-20px;padding:0 20px 6px;scrollbar-width:none}
+div.sur-carousel::-webkit-scrollbar{display:none}
+div.sur-carousel > *{flex:0 0 84%;scroll-snap-align:start}
+div.sur-fgrid[style*="grid"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:28px 20px !important}
+div.sur-fgrid > div:first-child,div.sur-fgrid > div:last-child{grid-column:1 / -1}
+.sur-mbar{display:flex !important}
+footer{padding-bottom:110px !important}
 .sur-topbar-l{display:none}
 .sur-topbar{justify-content:center !important}
 .sur-hdr{padding:12px 20px !important;row-gap:10px !important}
 .sur-nav{order:3;width:100%;flex-wrap:nowrap !important;overflow-x:auto;gap:0 20px !important;font-size:14px !important;-webkit-overflow-scrolling:touch;scrollbar-width:none;border-top:1px solid #E3E9F0;padding-top:4px}
 .sur-nav::-webkit-scrollbar{display:none}
 .sur-nav a{white-space:nowrap}
-.sur-cta{padding:11px 16px !important;font-size:14px !important}
+.sur-cta{display:none !important}
 .sur-logo-tag{display:none !important}
 .sur-logo svg{width:32px;height:48px}
 }
 /* mobile:end */
+
+
+
+
 
 
 
@@ -70,12 +93,13 @@ a{color:#376BCD}a:hover{color:#142646}
 <span>CA Lic. #[LICENSE NO.] · <a href="quote.html" style="color: #FAE16E; font-weight: 600; text-decoration: none">Call [PHONE]</a></span>
 </div>
 </div>
-<header style="background: #FFFFFF; border-bottom: 1px solid #E3E9F0">
+<header style="position: relative; background: #FFFFFF; border-bottom: 1px solid #E3E9F0">
 <div class="sur-hdr" style="max-width: 1280px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a class="sur-logo" href="index.html" aria-label="SUR Solar home" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #142646">
 <svg role="img" aria-label="SUR Solar logo" width="30" height="46" viewBox="11 0 42 64"><defs><clipPath id="sbHdr"><path d="M32 3 C34.5 8.5 44.45 24.57 48.45 31.5 A19 19 0 1 1 15.55 31.5 C19.55 24.57 29.5 8.5 32 3 Z"></path></clipPath></defs><path d="M32 3 C34.5 8.5 44.45 24.57 48.45 31.5 A19 19 0 1 1 15.55 31.5 C19.55 24.57 29.5 8.5 32 3 Z" fill="#376BCD"></path><g clip-path="url(#sbHdr)"><path d="M24.5 44 a7.5 7.5 0 0 1 15 0 z" fill="#FAE16E"></path><path d="M22.40 44.00 L18.80 44.00" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M23.13 40.33 L19.80 38.95" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M25.21 37.21 L22.67 34.67" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M28.33 35.13 L26.95 31.80" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M32.00 34.40 L32.00 30.80" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M35.67 35.13 L37.05 31.80" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M38.79 37.21 L41.33 34.67" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M40.87 40.33 L44.20 38.95" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M41.60 44.00 L45.20 44.00" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M-6.500 47.60 q3.500 -2.60 7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0" stroke="#FFFFFF" stroke-width="1.9" fill="none"></path><path d="M-6.500 52.40 q3.500 -2.60 7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0" stroke="#FFFFFF" stroke-width="1.9" fill="none"></path></g></svg>
 <span style="display: flex; flex-direction: column; line-height: 1"><span style="font-family: 'Manrope', sans-serif; font-size: 28px; letter-spacing: -0.005em"><span style="font-weight: 800; letter-spacing: 0.02em; color: #376BCD">SUR</span> <span style="font-weight: 500; color: #142646">Solar</span></span><span class="sur-logo-tag" style="font-size: 10px; font-weight: 600; letter-spacing: 0.22em; color: #4B5B70; margin-top: 5px">SOLAR HOT WATER · CALIFORNIA</span></span>
 </a>
+<details class="sur-menu" style="order: 2"><summary aria-label="Menu" style="width: 44px; height: 44px; border-radius: 8px; border: 1px solid #E3E9F0; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#142646" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><nav aria-label="Mobile" style="position: absolute; left: 0; right: 0; top: 100%; z-index: 40; background: #FFFFFF; border-bottom: 1px solid #E3E9F0; box-shadow: 0 16px 32px rgba(20,38,70,0.14); padding: 8px 20px 20px; display: flex; flex-direction: column; font-size: 18px; font-weight: 600"><a href="solar-hot-water.html" style="padding: 14px 0; border-bottom: 1px solid #EEF2F7; color: #142646; text-decoration: none">Solar Hot Water</a><a href="recirculation.html" style="padding: 14px 0; border-bottom: 1px solid #EEF2F7; color: #142646; text-decoration: none">Recirculation</a><a href="how-it-works.html" style="padding: 14px 0; border-bottom: 1px solid #EEF2F7; color: #142646; text-decoration: none">How It Works</a><a href="service-areas.html" style="padding: 14px 0; border-bottom: 1px solid #EEF2F7; color: #142646; text-decoration: none">Service Areas</a><a href="incentives.html" style="padding: 14px 0; border-bottom: 1px solid #EEF2F7; color: #142646; text-decoration: none">Incentives</a><a href="about.html" style="padding: 14px 0; border-bottom: 1px solid #EEF2F7; color: #142646; text-decoration: none">About</a><a href="faq.html" style="padding: 14px 0; border-bottom: 1px solid #EEF2F7; color: #142646; text-decoration: none">FAQ</a><a href="quote.html" style="margin-top: 16px; text-align: center; background: #FAE16E; color: #142646; text-decoration: none; padding: 14px; border-radius: 8px; font-weight: 700">Get a free quote</a></nav></details>
 <nav class="sur-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 15px; font-weight: 600">
 <a href="solar-hot-water.html" style="text-decoration: none; padding: 8px 0; border-bottom: 3px solid #EFC23F; color: #376BCD" aria-current="page">Solar Hot Water</a>
 <a href="recirculation.html" style="text-decoration: none; padding: 8px 0; border-bottom: 3px solid transparent; color: #142646">Recirculation</a>
@@ -194,9 +218,9 @@ a{color:#376BCD}a:hover{color:#142646}
 </div>
 </section>
 <footer style="background: #142646; color: #B9C8D8; padding: 64px 32px 36px">
-<div style="max-width: 1216px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 36px">
+<div class="sur-fgrid" style="max-width: 1216px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 36px">
 <div>
-<div style="display: flex; align-items: center; gap: 10px"><svg role="img" aria-label="SUR Solar logo" width="29" height="44" viewBox="11 0 42 64"><defs><clipPath id="sbFtr"><path d="M32 3 C34.5 8.5 44.45 24.57 48.45 31.5 A19 19 0 1 1 15.55 31.5 C19.55 24.57 29.5 8.5 32 3 Z"></path></clipPath></defs><path d="M32 3 C34.5 8.5 44.45 24.57 48.45 31.5 A19 19 0 1 1 15.55 31.5 C19.55 24.57 29.5 8.5 32 3 Z" fill="#8AB8F0"></path><g clip-path="url(#sbFtr)"><path d="M24.5 44 a7.5 7.5 0 0 1 15 0 z" fill="#FAE16E"></path><path d="M22.40 44.00 L18.80 44.00" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M23.13 40.33 L19.80 38.95" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M25.21 37.21 L22.67 34.67" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M28.33 35.13 L26.95 31.80" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M32.00 34.40 L32.00 30.80" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M35.67 35.13 L37.05 31.80" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M38.79 37.21 L41.33 34.67" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M40.87 40.33 L44.20 38.95" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M41.60 44.00 L45.20 44.00" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M-6.500 47.60 q3.500 -2.60 7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0" stroke="#142646" stroke-width="1.9" fill="none"></path><path d="M-6.500 52.40 q3.500 -2.60 7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0" stroke="#142646" stroke-width="1.9" fill="none"></path></g></svg><span style="font-family: 'Manrope', sans-serif; font-size: 28px"><span style="font-weight: 800; letter-spacing: 0.02em; color: #FFFFFF">SUR</span> <span style="font-weight: 500; color: #FAE16E">Solar</span></span></div>
+<div style="display: flex; align-items: center; gap: 10px"><svg role="img" aria-label="SUR Solar logo" width="29" height="44" viewBox="11 0 42 64"><defs><clipPath id="sbFtr"><path d="M32 3 C34.5 8.5 44.45 24.57 48.45 31.5 A19 19 0 1 1 15.55 31.5 C19.55 24.57 29.5 8.5 32 3 Z"></path></clipPath></defs><path d="M32 3 C34.5 8.5 44.45 24.57 48.45 31.5 A19 19 0 1 1 15.55 31.5 C19.55 24.57 29.5 8.5 32 3 Z" fill="#8AB8F0"></path><g clip-path="url(#sbFtr)"><path d="M24.5 44 a7.5 7.5 0 0 1 15 0 z" fill="#FAE16E"></path><path d="M22.40 44.00 L18.80 44.00" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M23.13 40.33 L19.80 38.95" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M25.21 37.21 L22.67 34.67" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M28.33 35.13 L26.95 31.80" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M32.00 34.40 L32.00 30.80" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M35.67 35.13 L37.05 31.80" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M38.79 37.21 L41.33 34.67" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M40.87 40.33 L44.20 38.95" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M41.60 44.00 L45.20 44.00" fill="none" stroke-linecap="round" stroke="#FAE16E" stroke-width="1.15"></path><path d="M-6.500 47.60 q3.500 -2.60 7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0" stroke="#FFFFFF" stroke-width="1.9" fill="none"></path><path d="M-6.500 52.40 q3.500 -2.60 7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0 t7.000 0" stroke="#FFFFFF" stroke-width="1.9" fill="none"></path></g></svg><span style="font-family: 'Manrope', sans-serif; font-size: 28px"><span style="font-weight: 800; letter-spacing: 0.02em; color: #FFFFFF">SUR</span> <span style="font-weight: 500; color: #FAE16E">Solar</span></span></div>
 <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6">Solar hot water for Monterey County and Lake County, California.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
@@ -230,6 +254,8 @@ a{color:#376BCD}a:hover{color:#142646}
 <span>Privacy · Terms · Accessibility</span>
 </div>
 </footer>
+<div class="sur-mbar" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,0.96); border-top: 1px solid #E3E9F0; box-shadow: 0 -6px 24px rgba(20,38,70,0.12)"><a href="quote.html" style="flex: 1; text-align: center; background: #FFFFFF; color: #142646; font-weight: 700; font-size: 16px; text-decoration: none; padding: 14px 10px; border-radius: 8px; border: 2px solid #142646">Call</a><a href="quote.html" style="flex: 2; text-align: center; background: #FAE16E; color: #142646; font-weight: 700; font-size: 16px; text-decoration: none; padding: 14px 10px; border-radius: 8px">Get a free quote</a></div>
+
 </div>
 
 </div>
